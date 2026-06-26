@@ -4,7 +4,7 @@ Smart To-Do List Manager
 A simple command-line task manager with priority levels, due dates,
 and persistent storage using a JSON file.
 
-Author: <your name here>
+Author: <sonam>
 """
 
 import json
